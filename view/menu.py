@@ -13,7 +13,7 @@ class Menu:
                 print("Quantidade invalida de sensores, digite novamente...")
 
         while (self.qtdSensores > 0):
-            entrada = input("Digite a temperatura em C°, a porcentagem de humidade (10, 20, 50) e se vai chover ou nao (0 nao ou 1 sim): ")
+            entrada = input("Digite a temperatura em C°, a porcentagem de umidade (10, 20, 50) e se vai chover ou nao (0 nao ou 1 sim): ")
             # Para converter depois
             valoresString = entrada.split()
 
